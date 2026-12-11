@@ -19,6 +19,7 @@ Las versiones de pruebas aún no están firmadas por Apple ni Google. Para asegu
 | `Wattboard-45-1.8.2-firmado.apk` (Android) | 1.8.2 · 23 Nov 2026 | `33eda1ffaa4e8681cb6226a4f005082daf66397bd960e736a34c2c9e7e3ffc72` |
 | `Wattboard-46-1.9.1-firmado.apk` (Android) | 1.9.1 · 24 Nov 2026 | `c1862cec65bbce91a132b37b13eefa6fc2f65ad223ad57398cdab70266f7716f` |
 | `Wattboard-47-1.9.2-firmado.apk` (Android) | 1.9.2 · 28 Nov 2026 | `0afd8a680bf40549ac1967ec624c69b6a8ecc8e5bd66c19006dfd432e1c35764` |
+| `Wattboard-48-1.10-firmado.apk` (Android) | 1.10 · 11 Dec 2026 | `833b7cfdf6fa3c276edd6e6b51d6b12ea089bb5bbb6afb1ab1a999b792eb08c6` |
 
 ## macOS
 Open Terminal and run / Abre Terminal y escribe:
